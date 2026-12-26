@@ -6,7 +6,7 @@ let person1 ={
 }
 
 let person2={
-    name:'satya',
+    name:'sam',
     age:'24',
     city:'vij'
 }
